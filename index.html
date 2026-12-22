@@ -1,37 +1,103 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Datamaze — Coming soon</title>
+    <title>Datamaze Sàrl · Votre guide dans le labyrinthe des données</title>
+    <meta
+      name="description"
+      content="Datamaze Sàrl, Martigny. Conseil en données, développement logiciel et IA. Contact : info@datamaze.ch"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
         min-height: 100vh;
+        min-height: 100dvh;
         display: grid;
         place-items: center;
-        font-family: system-ui, -apple-system, sans-serif;
-        background: #101423;
-        color: #f4f6fb;
+        font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.6;
+        background: #10161d;
+        color: #d3e3ef;
         text-align: center;
+        -webkit-font-smoothing: antialiased;
       }
       main {
-        padding: 2rem;
+        width: 100%;
+        max-width: 560px;
+        padding: 48px 24px;
+      }
+      .logo {
+        display: block;
+        width: min(300px, 70vw);
+        height: auto;
+        margin: 0 auto 28px;
       }
       h1 {
-        margin: 0 0 0.5rem;
-        font-size: clamp(2rem, 6vw, 3.5rem);
-      }
-      p {
         margin: 0;
-        color: #9aa6c2;
+        font-size: clamp(1.6rem, 5vw, 2.1rem);
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        color: #ffffff;
+      }
+      .tagline {
+        margin: 8px 0 0;
+        color: #9fb0c0;
+        font-size: 1.05rem;
+      }
+      .rule {
+        width: 48px;
+        height: 3px;
+        margin: 32px auto;
+        border: 0;
+        border-radius: 2px;
+        background: #00aeef;
+      }
+      address {
+        font-style: normal;
+      }
+      address p {
+        margin: 0 0 14px;
+      }
+      a {
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 1.15rem;
+        text-decoration: none;
+        border-bottom: 2px solid #00aeef;
+        padding-bottom: 2px;
+      }
+      a:hover,
+      a:focus-visible {
+        color: #00aeef;
+      }
+      .legal {
+        margin-top: 40px;
+        color: #64707e;
+        font-size: 0.85rem;
       }
     </style>
   </head>
   <body>
     <main>
-      <h1>Datamaze</h1>
-      <p>Dummy page — content coming soon.</p>
+      <img class="logo" src="/logo.svg" alt="Logo Datamaze" width="288" height="250" />
+      <h1>Datamaze Sàrl</h1>
+      <p class="tagline">Votre guide dans le labyrinthe des données.</p>
+
+      <hr class="rule" />
+
+      <address>
+        <p><a href="mailto:info@datamaze.ch">info@datamaze.ch</a></p>
+        <p>Rue du Bourg 91<br />1920 Martigny, Suisse</p>
+      </address>
+
+      <p class="legal">IDE : CHE-443.346.041</p>
     </main>
   </body>
 </html>
